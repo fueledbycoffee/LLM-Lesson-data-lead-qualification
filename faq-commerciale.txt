@@ -1,0 +1,79 @@
+===================================================
+FAQ COMMERCIALE — FLOWDESK
+===================================================
+
+Q: C'est combien ?
+R: Nos tarifs dependent de la taille de votre equipe et de vos besoins.
+   Nous avons 3 plans (Starter, Pro, Enterprise). Le mieux est de reserver
+   une demo de 30 minutes pour qu'on vous propose la formule adaptee.
+   Essai gratuit 14 jours disponible, sans carte bancaire.
+
+Q: Est-ce qu'il y a un essai gratuit ?
+R: Oui, 14 jours d'essai gratuit sur le plan Pro, sans engagement et
+   sans carte bancaire. Vous avez acces a toutes les fonctionnalites.
+
+Q: Ca s'integre avec Salesforce ?
+R: Oui, synchronisation bidirectionnelle contacts + opportunites.
+   Disponible sur les plans Pro et Enterprise. On peut aussi vous aider
+   a migrer depuis Salesforce si vous souhaitez changer.
+
+Q: Ca s'integre avec HubSpot ?
+R: Oui, import/export contacts et sync des pipelines. Disponible sur
+   tous les plans. Migration assistee gratuite sur Pro et Enterprise.
+
+Q: Ca marche avec Excel / Google Sheets ?
+R: Oui. Import CSV/Excel disponible sur tous les plans. Export aussi.
+   Integration Google Sheets native pour les rapports.
+
+Q: C'est pour combien d'utilisateurs ?
+R: Starter : jusqu'a 3 utilisateurs. Pro : jusqu'a 15. Enterprise : illimite.
+   Si votre equipe est entre deux plans, on peut en discuter en demo.
+
+Q: Vous gerez le RGPD ?
+R: Oui. FlowDesk est conforme RGPD : hebergement en Europe (France),
+   DPA (Data Processing Agreement) inclus, gestion du consentement
+   integree, droit a l'oubli automatise.
+
+Q: C'est long a mettre en place ?
+R: Starter : operationnel en 1 jour. Pro : 1-2 semaines avec migration
+   et formation. Enterprise : 2-4 semaines avec onboarding personnalise.
+   Dans tous les cas, c'est beaucoup plus rapide que les CRM traditionnels.
+
+Q: Je peux importer mes contacts existants ?
+R: Oui. Import CSV/Excel gratuit. Migration assistee depuis HubSpot,
+   Salesforce ou Pipedrive incluse sur Pro/Enterprise.
+
+Q: Vous avez une API ?
+R: Oui, API REST complete disponible sur Pro et Enterprise.
+   Documentation publique. Webhooks disponibles sur Enterprise.
+
+Q: Je peux parler a quelqu'un ?
+R: Bien sur. Vous pouvez reserver un creneau de 30 minutes avec un
+   conseiller. Il vous montrera FlowDesk en live et repondra a toutes
+   vos questions. C'est gratuit et sans engagement.
+
+Q: Quelle est la difference avec HubSpot ?
+R: FlowDesk est concu pour les PME francophones : interface 100% FR,
+   support en francais, conformite RGPD native, onboarding rapide.
+   HubSpot est excellent mais souvent surdimensionne (et plus cher)
+   pour des equipes de 5-50 personnes.
+
+Q: Quelle est la difference avec Pipedrive ?
+R: Pipedrive est un excellent outil de pipeline. FlowDesk ajoute le
+   marketing automation (sequences email, scoring, landing pages) en
+   plus du CRM. C'est un outil tout-en-un.
+
+Q: Est-ce que je suis engage ?
+R: Starter et Pro sont disponibles en mensuel sans engagement.
+   L'annuel offre une remise (montant a voir en demo). Enterprise
+   est annuel uniquement.
+
+Q: Vous faites de la formation ?
+R: Oui. Formation initiale incluse sur Pro et Enterprise. Webinaires
+   mensuels gratuits pour tous. Base de connaissances en ligne 24/7.
+   Formation sur-mesure disponible sur Enterprise.
+
+Q: J'ai une question technique tres specifique
+R: Le mieux est de reserver un RDV. Nos consultants techniques peuvent
+   repondre a toutes vos questions d'integration, de migration ou de
+   configuration.

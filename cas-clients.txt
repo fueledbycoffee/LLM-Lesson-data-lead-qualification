@@ -1,0 +1,78 @@
+===================================================
+CAS CLIENTS — FLOWDESK
+===================================================
+
+CAS 1 : DigitalBoost (agence marketing, 12 personnes)
+------------------------------------------------------
+Secteur : Agence marketing digital
+Taille : 12 collaborateurs
+Plan : Pro
+Probleme : Leads eparpilles entre Excel, emails et post-its. Aucun suivi
+           structure. 40% des leads tombaient dans l'oubli.
+Solution : Pipeline centralise + scoring automatique + sequences email.
+Resultats apres 6 mois :
+- Taux de conversion lead > client : +35%
+- Temps de reponse moyen : de 48h a 4h
+- Leads "oublies" : de 40% a 3%
+Citation : "On a enfin une vision claire de notre pipeline. Plus aucun lead
+           ne passe entre les mailles." — Julie M., Directrice commerciale
+
+---
+
+CAS 2 : MediSoft (editeur logiciel sante, 45 personnes)
+--------------------------------------------------------
+Secteur : HealthTech / SaaS B2B
+Taille : 45 collaborateurs, equipe sales de 8
+Plan : Enterprise
+Probleme : Migration depuis Salesforce jugee trop complexe et couteuse.
+           Equipe frustrée par la complexite de Salesforce pour leur taille.
+Solution : Migration assistee en 3 semaines. Formation equipe. SSO + API
+           pour connecter a leur produit.
+Resultats apres 1 an :
+- Cout CRM : -60% vs Salesforce
+- Adoption equipe : 95% (vs 40% sur Salesforce)
+- Deals conclus/mois : +22%
+Citation : "On pensait que quitter Salesforce serait un cauchemar. FlowDesk
+           a rendu ca simple." — Thomas R., CEO
+
+---
+
+CAS 3 : GreenPack (e-commerce packaging eco, 8 personnes)
+----------------------------------------------------------
+Secteur : E-commerce B2B
+Taille : 8 collaborateurs
+Plan : Starter puis Pro
+Probleme : Gestion clients sur Google Sheets. Pas d'emailing structure.
+           Aucun scoring. Le dirigeant faisait tout manuellement.
+Solution : Import contacts, setup pipeline, sequences de nurturing
+           automatiques pour les leads inactifs.
+Resultats apres 4 mois :
+- Base contacts qualifiee : de 800 contacts en vrac a 2 200 contacts segmentes
+- Taux d'ouverture emails : 38% (vs 12% avant sur Mailchimp en masse)
+- 1 commercial en moins necessaire grace a l'automatisation
+Citation : "Je passais 2h/jour a relancer manuellement. Maintenant c'est
+           automatique et ca convertit mieux." — Sarah K., Fondatrice
+
+---
+
+CAS 4 : ConseilPlus (cabinet de conseil RH, 25 personnes)
+----------------------------------------------------------
+Secteur : Conseil / Services B2B
+Taille : 25 collaborateurs, 6 consultants seniors
+Plan : Pro
+Probleme : Pas de CRM. Chaque consultant avait son propre carnet d'adresses.
+           Aucune visibilite sur le pipeline global. Previsions impossibles.
+Solution : CRM centralise + pipeline par consultant + dashboard direction.
+           Integration Google Calendar pour les RDV.
+Resultats apres 8 mois :
+- Visibilite pipeline : de 0% a 100%
+- Prevision CA : precision a +/- 10% (vs "au doigt mouille" avant)
+- Cross-selling entre consultants : +18% de CA additionnel
+Citation : "Pour la premiere fois, on sait exactement ou on en est et ou
+           on va." — Marc D., Associe
+
+---
+
+NOTE : ces cas clients sont disponibles sur le site web.
+Le chatbot peut les mentionner pour rassurer un prospect, mais ne doit
+PAS inventer de chiffres ou de resultats. S'en tenir aux donnees ci-dessus.

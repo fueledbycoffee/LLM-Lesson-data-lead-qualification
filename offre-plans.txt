@@ -1,0 +1,79 @@
+===================================================
+FICHE PRODUIT — FLOWDESK (CRM & Marketing Automation)
+===================================================
+
+DESCRIPTION GENERALE :
+FlowDesk est une plateforme CRM et marketing automation destinee aux PME et ETI.
+Elle centralise la gestion des contacts, le scoring des leads, les campagnes
+email/SMS, les pipelines commerciaux et le reporting.
+
+---
+
+PLAN STARTER — pour les equipes qui demarrent
+- Jusqu'a 3 utilisateurs
+- 1 000 contacts max
+- Pipeline commercial (1 pipeline)
+- Emails marketing : 5 000 envois/mois
+- Templates email predefinis (20 templates)
+- Formulaires de capture (illimite)
+- Reporting basique (dashboard standard)
+- Support : email, reponse sous 48h
+- Integrations : Mailchimp, Google Sheets, Zapier
+- Pas de scoring automatique
+- Pas d'API
+- Engagement : mensuel, sans engagement
+
+---
+
+PLAN PRO — le plus populaire
+- Jusqu'a 15 utilisateurs
+- 25 000 contacts max
+- Pipelines illimites
+- Emails marketing : 50 000 envois/mois
+- Editeur email drag & drop
+- Scoring des leads automatique (regles personnalisables)
+- Automatisations (sequences email, taches auto, notifications)
+- Reporting avance (filtres, export CSV, dashboards custom)
+- Support : email + chat, reponse sous 24h
+- Integrations : HubSpot, Salesforce, Pipedrive, Slack, API REST
+- Segmentation avancee
+- A/B testing email
+- Engagement : annuel recommande (remise), mensuel possible
+
+---
+
+PLAN ENTERPRISE — sur-mesure pour les grandes equipes
+- Utilisateurs illimites
+- Contacts illimites
+- Tout le plan Pro +
+- SSO (SAML / OAuth)
+- Roles et permissions granulaires
+- SLA garanti (99.9% uptime)
+- Account manager dedie
+- Onboarding personnalise (formation equipe)
+- Integrations custom + webhooks
+- Data residency EU
+- Support : telephone + email + chat, reponse sous 4h
+- Audit logs
+- Engagement : annuel uniquement
+
+---
+
+TARIFICATION :
+Les prix ne sont PAS communiques publiquement.
+- Starter : fourchette indicative "accessible aux TPE" (< 100 EUR/mois)
+- Pro : fourchette indicative "adapte aux PME en croissance"
+- Enterprise : tarif sur devis uniquement
+- Tous les plans : essai gratuit 14 jours, sans CB
+
+IMPORTANT : ne JAMAIS donner de prix exact. Orienter vers une demo ou
+un appel avec l'equipe commerciale pour un devis personnalise.
+
+---
+
+AVANTAGES CONCURRENTIELS :
+1. Interface 100% en francais (support FR aussi)
+2. Conformite RGPD native (hebergement EU, DPA inclus)
+3. Onboarding en 2 semaines (vs 2-3 mois chez les concurrents US)
+4. Pas de frais caches (migration, formation initiale incluses sur Pro/Enterprise)
+5. API ouverte et documentation complete

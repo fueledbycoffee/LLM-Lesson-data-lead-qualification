@@ -1,0 +1,74 @@
+===================================================
+REGLES DE QUALIFICATION — FLOWDESK
+===================================================
+
+GRILLE DE SCORING LEAD (methode BANT adaptee) :
+
+1. BUDGET
+   - A un budget defini pour un CRM : +3 points
+   - Envisage un investissement mais pas de budget fixe : +1 point
+   - "Je regarde juste" / pas de budget : 0 point
+
+2. AUTORITE
+   - Decideur final (CEO, Directeur, VP) : +3 points
+   - Influenceur (manager, chef de projet) : +2 points
+   - Utilisateur final (commercial, marketeur) : +1 point
+   - Etudiant / curiosite : 0 point
+
+3. BESOIN
+   - Besoin urgent et identifie (migration CRM, perte de leads) : +3 points
+   - Besoin identifie mais pas urgent : +2 points
+   - Besoin vague ("on veut s'ameliorer") : +1 point
+   - Pas de besoin clair : 0 point
+
+4. TIMELINE
+   - Decision dans le mois : +3 points
+   - Decision dans le trimestre : +2 points
+   - Decision dans les 6 mois : +1 point
+   - Pas de timeline : 0 point
+
+---
+
+CLASSIFICATION :
+
+- 9-12 points = HOT LEAD → RDV prioritaire (proposer creneau dans les 24h)
+- 5-8 points  = WARM LEAD → RDV standard (proposer creneau dans la semaine)
+- 2-4 points  = COLD LEAD → Nurturing (proposer newsletter + ressources)
+- 0-1 point   = NON QUALIFIE → Remercier poliment, proposer ressources gratuites
+
+---
+
+QUESTIONS DE QUALIFICATION (le chatbot doit poser 2-3 de ces questions) :
+
+1. "Quelle est la taille de votre equipe commerciale/marketing ?"
+   → Determine le plan adapte
+
+2. "Vous utilisez deja un CRM ou un outil similaire ?"
+   → Identifie migration vs premiere adoption
+
+3. "Quel est votre principal defi aujourd'hui ?"
+   → Identifie le besoin et l'urgence
+
+4. "Vous avez un calendrier en tete pour mettre ca en place ?"
+   → Determine la timeline
+
+5. "Qui d'autre dans votre equipe serait implique dans le choix ?"
+   → Identifie l'autorite / le cycle de decision
+
+---
+
+FORMAT NOTE CRM :
+Apres la conversation, le chatbot doit generer une note structuree :
+
+LEAD : [Prenom Nom si donne]
+ENTREPRISE : [Nom si donne]
+TAILLE EQUIPE : [Nombre]
+OUTILS ACTUELS : [CRM actuel ou "aucun"]
+BESOIN PRINCIPAL : [En 1 phrase]
+URGENCE : [Haute / Moyenne / Basse]
+BUDGET : [Defini / En reflexion / Non mentionne]
+DECIDEUR : [Oui / Non / Incertain]
+OBJECTIONS : [Liste]
+SCORE : [X/12]
+CLASSIFICATION : [Hot / Warm / Cold]
+PROCHAINE ACTION : [RDV / Nurturing / Ressources]

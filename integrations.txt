@@ -1,0 +1,54 @@
+===================================================
+INTEGRATIONS DISPONIBLES — FLOWDESK
+===================================================
+
+CRM & SALES :
+- Salesforce (sync bidirectionnelle contacts + opportunites)
+- HubSpot (import/export contacts, sync pipelines)
+- Pipedrive (sync deals + contacts)
+- Monday CRM (sync basique via Zapier)
+
+EMAIL & MARKETING :
+- Mailchimp (sync listes, import templates)
+- Sendinblue / Brevo (migration facile)
+- ActiveCampaign (import contacts + automations)
+
+PRODUCTIVITE :
+- Slack (notifications temps reel : nouveau lead, deal gagne, tache assignee)
+- Google Workspace (Calendar pour RDV, Sheets pour export, Gmail pour tracking)
+- Microsoft 365 (Outlook, Teams notifications, Excel export)
+
+E-COMMERCE :
+- Shopify (sync clients + commandes)
+- WooCommerce (sync produits + clients)
+- PrestaShop (via connecteur Zapier)
+
+FORMULAIRES & LANDING PAGES :
+- Typeform (capture leads directement dans FlowDesk)
+- Google Forms (via Zapier)
+- Webflow (formulaires natifs)
+- WordPress (plugin FlowDesk gratuit)
+
+SUPPORT :
+- Zendesk (sync tickets + contacts)
+- Intercom (historique conversations)
+- Freshdesk (sync basique)
+
+TECHNIQUE :
+- API REST (plan Pro et Enterprise)
+- Webhooks (plan Enterprise)
+- Zapier (2000+ apps, tous les plans)
+- Make / Integromat (tous les plans)
+- SDK JavaScript (tracking site web)
+
+---
+
+MIGRATION :
+- Import CSV/Excel gratuit sur tous les plans
+- Migration assistee depuis HubSpot, Salesforce, Pipedrive (gratuit sur Pro/Enterprise)
+- Accompagnement migration custom (Enterprise uniquement)
+- Delai moyen de migration : 1-2 semaines
+
+NOTE : si le prospect demande une integration non listee, proposer un RDV
+technique pour evaluer la faisabilite. Ne jamais promettre une integration
+qui n'existe pas.
